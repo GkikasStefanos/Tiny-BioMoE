@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: If you use this model, please cite the paper.
+title: Tiny-BioMoE
+type: software
+license: MIT
+authors:
+  - family-names: Gkikas
+    given-names: Stefanos
+    orcid: https://orcid.org/0000-0002-4123-1302
+  - family-names: Kyprakis
+    given-names: Ioannis
+    orcid: https://orcid.org/0009-0000-0711-5108
+  - family-names: Tsiknakis
+    given-names: Manolis
+    orcid: https://orcid.org/0000-0001-8454-1450
+preferred-citation:
+  type: conference-paper
+  title: "Tiny-BioMoE: a Lightweight Embedding Model for Biosignal Analysis"
+  authors:
+    - family-names: Gkikas
+      given-names: Stefanos
+      orcid: https://orcid.org/0000-0002-4123-1302
+    - family-names: Kyprakis
+      given-names: Ioannis
+      orcid: https://orcid.org/0009-0000-0711-5108
+    - family-names: Tsiknakis
+      given-names: Manolis
+      orcid: https://orcid.org/0000-0001-8454-1450
+  collection-title: Companion Proceedings of the 27th International Conference on Multimodal Interaction
+  collection-type: proceedings
+  year: 2025
+  start: 117
+  end: 126
+  doi: 10.1145/3747327.3764788
+  publisher:
+    name: Association for Computing Machinery

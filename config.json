@@ -1,0 +1,10 @@
+{
+  "architectures": [
+    "TinyBioMoE"
+  ],
+  "auto_map": {
+    "AutoConfig": "tinybiomoe.TinyBioMoEConfig",
+    "AutoModel": "tinybiomoe.TinyBioMoE"
+  },
+  "model_type": "tinybiomoe"
+}
